@@ -9,7 +9,7 @@ default title은 `이슈 등록하기`, `버그 해결하기`로 되어있습니
 
 # Comment
 default comment는 다음과 같이 되어있습니다. 다음과 같은 형식으로 Comment 작성 부탁드립니다.
-<img width="938" alt="image" src="https://user-images.githubusercontent.com/28296417/89178792-65b93200-d5c9-11ea-94c8-ad353701a8af.png">
+
 <img width="926" alt="image" src="https://user-images.githubusercontent.com/28296417/89178825-736eb780-d5c9-11ea-9f19-64f516fa5a5a.png">
 
 
