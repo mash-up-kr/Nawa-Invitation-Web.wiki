@@ -4,6 +4,9 @@
 - Bug 이슈 템플릿 : 버그 해결을 위한 이슈 템플릿 입니다.
 - Feature 이슈 템플릿 : Feature 생성/개선을 위한 이슈 템플릿 입니다.
 
+주의할 점은 다음과 같습니다.
+- assignees, labels, project 할당하기.
+
 # Title
 default title은 `이슈 등록하기`, `버그 해결하기`로 되어있습니다. `~기` 형식으로 Title 작성 부탁드립니다.
 
