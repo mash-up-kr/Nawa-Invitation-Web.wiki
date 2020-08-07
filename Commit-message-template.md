@@ -31,13 +31,21 @@
 - pull requests가 merge되는 순간 관련 이슈들이 자동으로 닫힙니다.
 
 ## commit message template 설정
+https://junwoo45.github.io/2020-02-06-commit_template/
 
+- gitmessage.txt 생성
+```
+vim ~/.gitmessage.txt
+템플릿 붙여넣기
+:wq
+```
+- git config 설정
 ```
  # 현재 저장소에만 설정
- git config commit.template ./github/commits/template.txt
+ git config commit.template ~/.gitmessage.txt
 
  # 전역으로 설정
- git config --global commit.template ./github/commits/template.txt
+ git config --global commit.template ~/.gitmessage.txt
 ```
 
 `git commit` 명령어로 지정된 커밋 템플릿을 불러올 수 있습니다. `:wq` 저장으로 커밋 메시지를 남길 수 있습니다.
