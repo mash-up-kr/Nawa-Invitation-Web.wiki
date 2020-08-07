@@ -44,5 +44,13 @@
 
 `git commit` 명령어로 지정된 커밋 템플릿을 불러올 수 있습니다. `:wq` 저장으로 커밋 메시지를 남길 수 있습니다.
 
-## husky 이용해서 commitlint, eslint 설정하기
+## husky 이용해서 commitlint, eslint 설정
+```
+"husky": {
+    "hooks": {
+      "pre-commit": "npm run checkTs && lint-staged",
+      "commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
+    }
+  },
+```
 
