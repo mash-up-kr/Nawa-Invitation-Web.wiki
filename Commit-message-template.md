@@ -1,4 +1,3 @@
-## Commit message template
 ```
 <타입>(!): #<이슈 번호>. <제목>
 
