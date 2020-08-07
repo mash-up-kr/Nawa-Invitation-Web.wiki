@@ -1,4 +1,4 @@
-## workflow
+## Workflow
 
 - 작업 단위 issue에 올리기 (issue template 지키기)
 - 작업 할 issue 칸반 보드 In progress 에 옮기기
@@ -7,8 +7,10 @@
 - pull request 날리기 (pull request 지키기)
 - 리뷰어의 approve가 나면 develop branch에 merge 하기
 
-## branch strategy
+## Branch strategy
 - GitHub flow를 기본적으로 따름
 - default branch는 develop branch
 - feature branch에서 기능별로 branch 생성하기(로컬에서)(ex. feature/login)
 - origin의 develop branch로 pull request 날리기
+
+## Coding convention
