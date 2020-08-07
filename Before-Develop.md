@@ -1,5 +1,4 @@
 ## Workflow
-
 - 작업 단위 issue에 올리기 (issue template 지키기)
 - 작업 할 issue 칸반 보드 In progress 에 옮기기
 - 작업 할 issue에 대한 branch 생성하기 (있으면 생략)
