@@ -28,7 +28,6 @@
 ## 주의사항
 - Commit message template는 [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/) 규약을 따릅니다.
 - scope는 작성하지 않습니다.
-- pull requests가 merge되는 순간 관련 이슈들이 자동으로 닫힙니다.
 
 ## commit message template 설정
 https://junwoo45.github.io/2020-02-06-commit_template/
