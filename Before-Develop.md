@@ -9,7 +9,7 @@
 ## Branch strategy
 - GitHub flow를 기본적으로 따름
 - default branch는 develop branch
-- feature branch에서 기능별로 branch 생성하기(로컬에서)(ex. feature/login)
+- feature branch에서 기능별로 branch 생성하기(ex.feature/login)
 - origin의 develop branch로 pull request 날리기
 
 ## Coding convention
